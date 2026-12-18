@@ -31,6 +31,7 @@ jobs:
           deprecated = "no"
           module_openxr_enabled = "no"
           module_fbx_enabled = "no"
+          generate_android_binaries = "yes"
           PYEOF
 
       - name: Setup Python & SCons
@@ -53,18 +54,15 @@ jobs:
           "$SDKMANAGER" "ndk;${NDK_VER}"
           echo "ANDROID_NDK_ROOT=/usr/local/lib/android/sdk/ndk/${NDK_VER}" >> $GITHUB_ENV
 
-      - name: Build libgodot_android.so (arm64)
+      - name: Build Godot Android Editor APK (arm64)
         run: |
           scons -j$(nproc) profile=custom.py
-
-      - name: Assemble Android Editor APK
-        working-directory: platform/android/java
-        run: |
-          chmod +x gradlew
-          ./gradlew :editor:assembleAndroidDebug
+          ls -lh bin/
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: Godot-4.8-MobileUI-arm64-debug
-          path: platform/android/java/editor/build/outputs/apk/android/debug/*.apk
+          path: |
+            bin/android_editor-android-debug.apk
+            platform/android/java/editor/build/outputs/apk/android/debug/*.apk
