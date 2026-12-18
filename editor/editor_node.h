@@ -450,8 +450,8 @@ private:
 	ConfirmationDialog *disk_changed = nullptr;
 	ConfirmationDialog *project_data_missing = nullptr;
 
-	bool scene_distraction_free = false;
-	bool script_distraction_free = false;
+	bool scene_distraction_free = true;
+	bool script_distraction_free = true;
 
 	bool changing_scene = false;
 	bool cmdline_mode = false;
