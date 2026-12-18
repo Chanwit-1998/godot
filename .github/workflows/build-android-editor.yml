@@ -1,6 +1,9 @@
 name: Build Godot 4.8 Android Editor (mobile-ui)
 
 on:
+  push:
+    branches:
+      - mobile-ui
   workflow_dispatch:
 
 jobs:
@@ -16,6 +19,19 @@ jobs:
 
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Create custom.py
+        run: |
+          cat > custom.py << 'PYEOF'
+          platform = "android"
+          target = "editor"
+          arch = "arm64"
+          optimize = "size"
+          debug_symbols = "no"
+          deprecated = "no"
+          module_openxr_enabled = "no"
+          module_fbx_enabled = "no"
+          PYEOF
 
       - name: Setup Python & SCons
         uses: actions/setup-python@v5

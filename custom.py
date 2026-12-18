@@ -1,8 +1,0 @@
-platform = "android"
-target = "editor"
-arch = "arm64"
-optimize = "size"
-debug_symbols = "no"
-deprecated = "no"
-module_openxr_enabled = "no"
-module_fbx_enabled = "no"
