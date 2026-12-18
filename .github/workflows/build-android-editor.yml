@@ -37,7 +37,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install scons
+      - run: pip install scons zstandard
 
       - name: Setup Java 17
         uses: actions/setup-java@v4
