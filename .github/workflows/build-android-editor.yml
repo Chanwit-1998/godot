@@ -1,4 +1,4 @@
-name: Build Godot 4.8 Android Editor (mobile-ui)
+name: Build Chanwit game (Godot 4.8 mobile-ui)
 
 on:
   push:
@@ -20,25 +20,29 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Create custom.py
-        run: |
-          cat > custom.py << 'PYEOF'
-          platform = "android"
-          target = "editor"
-          arch = "arm64"
-          optimize = "size"
-          debug_symbols = "no"
-          deprecated = "no"
-          module_openxr_enabled = "no"
-          module_fbx_enabled = "no"
-          generate_android_binaries = "yes"
-          PYEOF
-
       - name: Setup Python & SCons
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install scons zstandard
+      - run: pip install scons zstandard pillow
+
+      - name: Apply Chanwit game icons
+        run: |
+          python3 - << 'PYEOF'
+          import glob, os
+          from PIL import Image
+          src = Image.open("chanwit_logo.png").convert("RGBA")
+          for pat in [
+              "platform/android/java/editor/src/main/res/mipmap-*/icon*.png",
+              "platform/android/java/editor/src/main/res/drawable-*/icon*.png",
+              "platform/android/java/editor/src/main/res/mipmap-*/ic_launcher*.png",
+          ]:
+              for path in glob.glob(pat):
+                  with Image.open(path) as old:
+                      w, h = old.size
+                  src.resize((w, h), Image.Resampling.LANCZOS).save(path, "PNG")
+                  print(f"ICON: {path} ({w}x{h})")
+          PYEOF
 
       - name: Setup Java 17
         uses: actions/setup-java@v4
@@ -54,15 +58,14 @@ jobs:
           "$SDKMANAGER" "ndk;${NDK_VER}"
           echo "ANDROID_NDK_ROOT=/usr/local/lib/android/sdk/ndk/${NDK_VER}" >> $GITHUB_ENV
 
-      - name: Build Godot Android Editor APK (arm64)
+      - name: Build Chanwit game Editor APK (arm64)
         run: |
-          scons -j$(nproc) profile=custom.py
+          scons -j$(nproc) platform=android target=editor arch=arm64 optimize=size debug_symbols=no deprecated=no module_openxr_enabled=no module_fbx_enabled=no generate_android_binaries=yes
           ls -lh bin/
+          test -f bin/android_editor-android-debug.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Godot-4.8-MobileUI-arm64-debug
-          path: |
-            bin/android_editor-android-debug.apk
-            platform/android/java/editor/build/outputs/apk/android/debug/*.apk
+          name: Chanwit-game-arm64-debug
+          path: bin/android_editor-android-debug.apk
