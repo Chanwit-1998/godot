@@ -813,7 +813,7 @@ void EditorSettings::_load_defaults(Ref<ConfigFile> p_extra_config) {
 	_initial_set("text_editor/appearance/gutters/show_info_gutter", true, true);
 
 	// Appearance: Minimap
-	_initial_set("text_editor/appearance/minimap/show_minimap", true, true);
+	_initial_set("text_editor/appearance/minimap/show_minimap", false, true);
 	EDITOR_SETTING(Variant::INT, PROPERTY_HINT_RANGE, "text_editor/appearance/minimap/minimap_width", 80, "50,250,1")
 
 	// Appearance: Drag Info Label
@@ -879,7 +879,7 @@ void EditorSettings::_load_defaults(Ref<ConfigFile> p_extra_config) {
 	_initial_set("text_editor/behavior/documentation/enable_tooltips", true, true);
 
 	// Script list
-	_initial_set("text_editor/script_list/show_members_overview", true, true);
+	_initial_set("text_editor/script_list/show_members_overview", false, true);
 	_initial_set("text_editor/script_list/sort_members_outline_alphabetically", false, true);
 	_initial_set("text_editor/script_list/script_temperature_enabled", true);
 	_initial_set("text_editor/script_list/script_temperature_history_size", 15);

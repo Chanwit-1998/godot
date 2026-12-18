@@ -4003,6 +4003,7 @@ DocumentEditorContainer::DocumentEditorContainer(bool p_is_main_editor, const St
 	script_split->add_child(list_split);
 	list_split->set_v_size_flags(SIZE_EXPAND_FILL);
 	list_split->set_drag_nested_intersections(true);
+	list_split->set_visible(false);
 
 	document_list = memnew(DocumentList(this));
 
