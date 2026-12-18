@@ -61,11 +61,11 @@ jobs:
       - name: Build Chanwit game Editor APK (arm64)
         run: |
           scons -j$(nproc) platform=android target=editor arch=arm64 optimize=size debug_symbols=no deprecated=no module_openxr_enabled=no module_fbx_enabled=no generate_android_binaries=yes
-          ls -lh bin/
-          test -f bin/android_editor-android-debug.apk
+          ls -lh bin/android_editor_builds/
+          find bin -name '*.apk'
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: Chanwit-game-arm64-debug
-          path: bin/android_editor-android-debug.apk
+          path: bin/android_editor_builds/*android-debug.apk
