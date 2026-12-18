@@ -1,0 +1,54 @@
+name: Build Godot 4.8 Android Editor (mobile-ui)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-android-editor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+
+    steps:
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost
+          df -h
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python & SCons
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install scons
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install Android NDK 29.0.14206865
+        run: |
+          NDK_VER="29.0.14206865"
+          SDKMANAGER=$(ls /usr/local/lib/android/sdk/cmdline-tools/*/bin/sdkmanager | head -n 1)
+          yes | "$SDKMANAGER" --licenses > /dev/null
+          "$SDKMANAGER" "ndk;${NDK_VER}"
+          echo "ANDROID_NDK_ROOT=/usr/local/lib/android/sdk/ndk/${NDK_VER}" >> $GITHUB_ENV
+
+      - name: Build libgodot_android.so (arm64)
+        run: |
+          scons -j$(nproc) profile=custom.py
+
+      - name: Assemble Android Editor APK
+        working-directory: platform/android/java
+        run: |
+          chmod +x gradlew
+          ./gradlew :editor:assembleAndroidDebug
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Godot-4.8-MobileUI-arm64-debug
+          path: platform/android/java/editor/build/outputs/apk/android/debug/*.apk

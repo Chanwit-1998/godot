@@ -1,61 +1,149 @@
-# Thai translation of the Godot Engine extractable strings.
-# Copyright (c) 2014-present Godot Engine contributors.
-# Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
-# This file is distributed under the same license as the Godot source code.
 msgid ""
 msgstr ""
-"Project-Id-Version: Godot Engine extractable strings\n"
-"Report-Msgid-Bugs-To: https://github.com/godotengine/godot\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2023-12-13 14:13+0000\n"
-"Last-Translator: รัชพล คิดการ <rutchaphon.far@gmail.com>\n"
-"Language-Team: Thai <https://hosted.weblate.org/projects/godot-engine/godot/"
-"th/>\n"
+"Project-Id-Version: Godot Engine\n"
 "Language: th\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.3-rc\n"
 
-msgid "Save"
-msgstr "บันทึก"
+msgid "(Other)"
+msgstr "(อื่น)"
 
-msgid "Clear"
-msgstr "เคลียร์"
+msgid "(Un)favorite current folder."
+msgstr "(Un)favorite current folder."
+
+msgid ", in slot %d of graph node %s (%s)"
+msgstr "ในช่อง %d ของโหนดกราฟ %s (%s)"
 
 msgid "Add current color as a preset."
 msgstr "เพิ่มสีปัจจุบันเป็นพรีเซ็ต"
 
-msgid "Open"
-msgstr "เปิด"
+msgid "Alert!"
+msgstr "Alert!"
 
-msgid "Select Current Folder"
-msgstr "เลือกโฟลเดอร์ปัจจุบัน"
-
-msgid "Select This Folder"
-msgstr "เลือกโฟลเดอร์นี้"
+msgid "All Files"
+msgstr "ไฟล์ทั้งหมด"
 
 msgid "All Recognized"
 msgstr "ทุกนามสุกลที่รู้จัก"
 
-msgid "Open a File"
-msgstr "เปิดไฟล์"
+msgid "Alpha"
+msgstr "Alpha"
 
-msgid "Open File(s)"
-msgstr "เปิดไฟล์"
+msgid "Arabic Letter Mark (ALM)"
+msgstr "เครื่องหมายตัวอักษรอารบิก (ALM)"
 
-msgid "Open a Directory"
-msgstr "เปิดโฟลเดอร์"
+msgid "Auto-Detect Direction"
+msgstr "ตรวจจับทิศทางอัตโนมัติ"
 
-msgid "Open a File or Directory"
-msgstr "เปิดไฟล์หรือโฟลเดอร์"
+msgid "Automatically arrange selected nodes."
+msgstr "จัดเรียงโหนดที่เลือกโดยอัตโนมัติ"
 
-msgid "Save a File"
-msgstr "บันทึกไฟล์"
+msgid "Cancel"
+msgstr "ยกเลิก"
 
-msgid "Go to previous folder."
-msgstr "ไปยังโฟลเดอร์ก่อนหน้า"
+msgid "Change the snapping distance."
+msgstr "เปลี่ยนระยะการสแนป"
+
+msgid "Clear"
+msgstr "เคลียร์"
+
+msgid "Clear the currently loaded color palettes in the picker."
+msgstr "Clear the currently loaded color palettes in the picker."
+
+msgid "Code completion list:"
+msgstr "Code completion list:"
+
+msgid "Color: %s"
+msgstr "สี: %s"
+
+msgid "Color: %s\nLMB: Apply color"
+msgstr "Color: %s\nLMB: Apply color"
+
+msgid "Color: %s\nLMB: Apply color\nRMB: Remove preset"
+msgstr "Color: %s\nLMB: Apply color\nRMB: Remove preset"
+
+msgid "Colorized Sliders"
+msgstr "Colorized Sliders"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Copy Color"
+msgstr "Copy Color"
+
+msgid "Copy Path"
+msgstr "Copy Path"
+
+msgid "Copy the color value."
+msgstr "Copy the color value."
+
+msgid "Could not create folder."
+msgstr "ไม่สามารถสร้างโฟลเดอร์"
+
+msgid "Create Folder"
+msgstr "สร้างโฟลเดอร์"
+
+msgid "Create a new folder."
+msgstr "สร้างโฟลเดอร์ใหม่"
+
+msgid "Cut"
+msgstr "ตัด"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Delete the selected file?\nDepending on your filesystem configuration, the files will either be moved to the system trash or deleted permanently."
+msgstr "ลบไฟล์ที่เลือก?\nไฟล์จะถูกย้ายไปยังถังขยะของระบบหรือถูกลบอย่างถาวร ทั้งนี้ขึ้นอยู่กับการกำหนดค่าระบบไฟล์ของคุณ"
+
+msgid "Directories & Files:"
+msgstr "ไฟล์และโฟลเดอร์:"
+
+msgid "Display Control Characters"
+msgstr "แสดงอักขระควบคุม"
+
+msgid "Drive"
+msgstr "ขับ"
+
+msgid "Edit Input Port Connection"
+msgstr "แก้ไขการเชื่อมต่อพอร์ตอินพุต"
+
+msgid "Edit Output Port Connection"
+msgstr "แก้ไขการเชื่อมต่อพอร์ตเอาท์พุต"
+
+msgid "Emoji & Symbols"
+msgstr "อิโมจิและสัญลักษณ์"
+
+msgid "Enter a hex code (\"#ff0000\") or named color (\"red\")."
+msgstr "Enter a hex code (\"#ff0000\") or named color (\"red\")."
+
+msgid "Expr"
+msgstr "Expr"
+
+msgid "Favorites:"
+msgstr "รายการโปรด:"
+
+msgid "File \"%s\" already exists.\nDo you want to overwrite it?"
+msgstr "ไฟล์ \"%s\" มีอยู่แล้ว\nคุณต้องการเขียนทับหรือไม่?"
+
+msgid "File:"
+msgstr "ไฟล์:"
+
+msgid "Filename Filter:"
+msgstr "ตัวกรองชื่อไฟล์:"
+
+msgid "Filter:"
+msgstr "Filter:"
+
+msgid "First Strong Isolate (FSI)"
+msgstr "การแยกที่แข็งแกร่งครั้งแรก (FSI)"
+
+msgid "Follow Input Port Connection"
+msgstr "ปฏิบัติตามการเชื่อมต่อพอร์ตอินพุต"
+
+msgid "Follow Output Port Connection"
+msgstr "ปฏิบัติตามการเชื่อมต่อพอร์ตเอาท์พุต"
 
 msgid "Go to next folder."
 msgstr "ไปยังโฟลเดอร์ถัดไป"
@@ -63,29 +151,302 @@ msgstr "ไปยังโฟลเดอร์ถัดไป"
 msgid "Go to parent folder."
 msgstr "ไปยังโฟลเดอร์หลัก"
 
-msgid "Path:"
-msgstr "ตำแหน่ง:"
+msgid "Go to previous folder."
+msgstr "ไปยังโฟลเดอร์ก่อนหน้า"
 
-msgid "Refresh files."
-msgstr "รีเฟรชไฟล์"
+msgid "HSV Rectangle"
+msgstr "HSV Rectangle"
 
-msgid "Directories & Files:"
-msgstr "ไฟล์และโฟลเดอร์:"
+msgid "HSV Wheel"
+msgstr "ล้อ HSV"
 
-msgid "Toggle the visibility of hidden files."
-msgstr "เปิด/ปิดการแสดงไฟล์ที่ซ่อน"
+msgid "Hex"
+msgstr "Hex"
 
-msgid "File:"
-msgstr "ไฟล์:"
+msgid "Hex code or named color"
+msgstr "Hex code or named color"
 
-msgid "Create Folder"
-msgstr "สร้างโฟลเดอร์"
+msgid "Hexadecimal Values"
+msgstr "Hexadecimal Values"
+
+msgid "Insert Control Character"
+msgstr "แทรกอักขระควบคุม"
+
+msgid "Intensity"
+msgstr "Intensity"
+
+msgid "Invalid extension, or empty filename."
+msgstr "นามสกุลไม่ถูกต้องหรือชื่อไฟล์ว่างเปล่า"
+
+msgid "Left-to-Right"
+msgstr "ซ้ายไปขวา"
+
+msgid "Left-to-Right Isolate (LRI)"
+msgstr "แยกจากซ้ายไปขวา (LRI)"
+
+msgid "Left-to-Right Mark (LRM)"
+msgstr "เครื่องหมายจากซ้ายไปขวา (LRM)"
+
+msgid "Linear"
+msgstr "Linear"
+
+msgid "Load"
+msgstr "Load"
+
+msgid "Load Color Palette"
+msgstr "Load Color Palette"
+
+msgid "Load existing color palette."
+msgstr "Load existing color palette."
 
 msgid "Name:"
 msgstr "ชื่อ:"
 
-msgid "Could not create folder."
-msgstr "ไม่สามารถสร้างโฟลเดอร์"
+msgid "Network"
+msgstr "เครือข่าย"
+
+msgid "New Code Region"
+msgstr "New Code Region"
+
+msgid "New Folder..."
+msgstr "New Folder..."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OK HL Rectangle"
+msgstr "ตกลง HL สี่เหลี่ยมผืนผ้า"
+
+msgid "OK HS Rectangle"
+msgstr "OK HS Rectangle"
+
+msgid "OKHSL Circle"
+msgstr "OKHSL Circle"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Open File(s)"
+msgstr "เปิดไฟล์"
+
+msgid "Open a Directory"
+msgstr "เปิดโฟลเดอร์"
+
+msgid "Open a File"
+msgstr "เปิดไฟล์"
+
+msgid "Open a File or Directory"
+msgstr "เปิดไฟล์หรือโฟลเดอร์"
+
+msgid "Open in File Explorer"
+msgstr "Open in File Explorer"
+
+msgid "Open in File Manager"
+msgstr "Open in File Manager"
+
+msgid "Open in Files"
+msgstr "Open in Files"
+
+msgid "Open in Finder"
+msgstr "Open in Finder"
+
+msgid "Paste"
+msgstr "วาง"
+
+msgid "Path:"
+msgstr "ตำแหน่ง:"
+
+msgid "Pick"
+msgstr "Pick"
+
+msgid "Pick a color from the application window."
+msgstr "Pick a color from the application window."
+
+msgid "Pick a color from the screen."
+msgstr "Pick a color from the screen."
+
+msgid "Please Confirm..."
+msgstr "กรุณายืนยัน..."
+
+msgid "Pop Direction Formatting (PDF)"
+msgstr "การจัดรูปแบบทิศทางป๊อป (PDF)"
+
+msgid "Pop Direction Isolate (PDI)"
+msgstr "ป๊อปทิศทางแยก (PDI)"
+
+msgid "Recent Colors"
+msgstr "Recent Colors"
+
+msgid "Recent:"
+msgstr "ล่าสุด:"
+
+msgid "Redo"
+msgstr "ทำซ้ำ"
+
+msgid "Refresh"
+msgstr "Refresh"
+
+msgid "Refresh files."
+msgstr "รีเฟรชไฟล์"
+
+msgid "Right-to-Left"
+msgstr "ขวาไปซ้าย"
+
+msgid "Right-to-Left Isolate (RLI)"
+msgstr "แยกจากขวาไปซ้าย (RLI)"
+
+msgid "Right-to-Left Mark (RLM)"
+msgstr "เครื่องหมายจากขวาไปซ้าย (RLM)"
+
+msgid "Same as Layout Direction"
+msgstr "เช่นเดียวกับทิศทางเค้าโครง"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Save As"
+msgstr "Save As"
+
+msgid "Save Color Palette"
+msgstr "Save Color Palette"
+
+msgid "Save a File"
+msgstr "บันทึกไฟล์"
+
+msgid "Save the current color palette as a new to reuse later."
+msgstr "Save the current color palette as a new to reuse later."
+
+msgid "Save the current color palette to reuse later."
+msgstr "Save the current color palette to reuse later."
+
+msgid "Screen Recording permission is required to pick colors from the other application windows.\nClick here to request access..."
+msgstr "Screen Recording permission is required to pick colors from the other application windows.\nClick here to request access..."
+
+msgid "Screen Recording permission missing!"
+msgstr "Screen Recording permission missing!"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Select All"
+msgstr "เลือกทั้งหมด"
+
+msgid "Select Current Folder"
+msgstr "เลือกโฟลเดอร์ปัจจุบัน"
+
+msgid "Select This Folder"
+msgstr "เลือกโฟลเดอร์นี้"
+
+msgid "Select a picker mode."
+msgstr "Select a picker mode."
+
+msgid "Select a picker shape."
+msgstr "Select a picker shape."
+
+msgid "Show Package Contents"
+msgstr "แสดงเนื้อหาแพ็คเกจ"
+
+msgid "Show all options available."
+msgstr "Show all options available."
+
+msgid "Show in File Explorer"
+msgstr "Show in File Explorer"
+
+msgid "Show in File Manager"
+msgstr "Show in File Manager"
+
+msgid "Show in Files"
+msgstr "Show in Files"
+
+msgid "Show in Finder"
+msgstr "Show in Finder"
+
+msgid "Soft Hyphen (SHY)"
+msgstr "ยัติภังค์อ่อน (SHY)"
+
+msgid "Sort by Modified Time (Newest First)"
+msgstr "เรียงตามเวลาที่แก้ไข (ใหม่สุดก่อน)"
+
+msgid "Sort by Modified Time (Oldest First)"
+msgstr "จัดเรียงตามเวลาที่แก้ไข (เก่าที่สุดก่อน)"
+
+msgid "Sort by Name (Ascending)"
+msgstr "Sort by Name (Ascending)"
+
+msgid "Sort by Name (Descending)"
+msgstr "เรียงตามชื่อ (จากมากไปน้อย)"
+
+msgid "Sort by Type (Ascending)"
+msgstr "เรียงตามประเภท (จากน้อยไปหามาก)"
+
+msgid "Sort by Type (Descending)"
+msgstr "เรียงตามประเภท (จากมากไปน้อย)"
+
+msgid "Sort files"
+msgstr "จัดเรียงไฟล์"
+
+msgid "Start of Left-to-Right Embedding (LRE)"
+msgstr "เริ่มต้นการฝังจากซ้ายไปขวา (LRE)"
+
+msgid "Start of Left-to-Right Override (LRO)"
+msgstr "เริ่มต้นการแทนที่จากซ้ายไปขวา (LRO)"
+
+msgid "Start of Right-to-Left Embedding (RLE)"
+msgstr "เริ่มต้นการฝังจากขวาไปซ้าย (RLE)"
+
+msgid "Start of Right-to-Left Override (RLO)"
+msgstr "จุดเริ่มต้นของการแทนที่จากขวาไปซ้าย (RLO)"
+
+msgid "Swatches"
+msgstr "Swatches"
+
+msgid "Text Writing Direction"
+msgstr "ทิศทางการเขียนข้อความ"
+
+msgid "The changes to this palette have not been saved to a file."
+msgstr "การเปลี่ยนแปลงในจานสีนี้ไม่ได้รับการบันทึกลงในไฟล์"
+
+msgid "Toggle snapping to the grid."
+msgstr "สลับการจัดชิดตาราง"
+
+msgid "Toggle the graph minimap."
+msgstr "สลับแผนที่ย่อของกราฟ"
+
+msgid "Toggle the visibility of hidden files."
+msgstr "เปิด/ปิดการแสดงไฟล์ที่ซ่อน"
+
+msgid "Toggle the visibility of the filter for file names."
+msgstr "สลับการมองเห็นตัวกรองสำหรับชื่อไฟล์"
+
+msgid "Toggle the visual grid."
+msgstr "สลับตารางภาพ"
+
+msgid "Undo"
+msgstr "ยกเลิกการกระทำ"
+
+msgid "VHS Circle"
+msgstr "VHS Circle"
+
+msgid "View items as a grid of thumbnails."
+msgstr "ดูรายการเป็นตารางภาพขนาดย่อ"
+
+msgid "View items as a list."
+msgstr "ดูรายการเป็นรายการ"
+
+msgid "Word Joiner (WJ)"
+msgstr "Word Joiner (WJ)"
+
+msgid "You don't have permission to access contents of this folder."
+msgstr "You don't have permission to access contents of this folder."
+
+msgid "Zero-Width Joiner (ZWJ)"
+msgstr "ช่างไม้ความกว้างเป็นศูนย์ (ZWJ)"
+
+msgid "Zero-Width Non-Joiner (ZWNJ)"
+msgstr "ผู้ที่ไม่ใช่ช่างไม้ที่มีความกว้างเป็นศูนย์ (ZWNJ)"
+
+msgid "Zoom In"
+msgstr "ขยาย"
 
 msgid "Zoom Out"
 msgstr "ย่อ"
@@ -93,26 +454,36 @@ msgstr "ย่อ"
 msgid "Zoom Reset"
 msgstr "รีเซ็ตการซูม"
 
-msgid "Zoom In"
-msgstr "ขยาย"
+msgid "connection from %s (%s) port %d"
+msgstr "การเชื่อมต่อจากพอร์ต %s (%s) %d"
 
-msgid "Cut"
-msgstr "ตัด"
+msgid "connection to %s (%s) port %d"
+msgstr "การเชื่อมต่อกับพอร์ต %s (%s) %d"
 
-msgid "Copy"
-msgstr "คัดลอก"
+msgid "currently selecting target port"
+msgstr "กำลังเลือกพอร์ตเป้าหมาย"
 
-msgid "Paste"
-msgstr "วาง"
+msgid "graph node %s (%s)"
+msgstr "โหนดกราฟ %s (%s)"
 
-msgid "Select All"
-msgstr "เลือกทั้งหมด"
+msgid "has %d slots"
+msgstr "มีช่อง %d"
 
-msgid "Undo"
-msgstr "ยกเลิกการกระทำ"
+msgid "input port, type: %d"
+msgstr "พอร์ตอินพุตประเภท: %d"
 
-msgid "Redo"
-msgstr "ทำซ้ำ"
+msgid "input port, type: %s"
+msgstr "พอร์ตอินพุตประเภท: %s"
 
-msgid "(Other)"
-msgstr "(อื่น)"
+msgid "no connections"
+msgstr "ไม่มีการเชื่อมต่อ"
+
+msgid "output port, type: %d"
+msgstr "พอร์ตเอาท์พุตประเภท: %d"
+
+msgid "output port, type: %s"
+msgstr "พอร์ตเอาท์พุตประเภท: %s"
+
+msgid "slot %d of %d"
+msgstr "ช่อง %d จาก %d"
+
